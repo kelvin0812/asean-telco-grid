@@ -44,7 +44,7 @@ export default function HomePage() {
                 View Source on GitHub
               </a>
               <a
-                href="/HACK-MY-097_PDGS_v03.pdf"
+                href={`${GITHUB_URL}/blob/master/submission/HACK-MY-097_PDGS_v03.pdf`}
                 target="_blank"
                 rel="noreferrer"
                 className="text-sm font-medium text-white/50 underline decoration-white/20 underline-offset-4 hover:text-white/80"
